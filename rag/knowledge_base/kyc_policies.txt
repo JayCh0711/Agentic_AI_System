@@ -1,0 +1,61 @@
+# AgentBanker - KYC (Know Your Customer) Policies
+
+## Required Documents
+### Mandatory (all customers must provide):
+1. Government-issued Photo ID (any one):
+   - Valid passport
+   - Driver's license
+   - State-issued ID card
+   - Military ID
+
+2. Social Security Number (SSN):
+   - SSN card or
+   - W-2 form or
+   - SSA-1099 form
+
+3. Proof of Address (any one, dated within 90 days):
+   - Utility bill (electric, water, gas)
+   - Bank statement from another institution
+   - Lease/rental agreement
+   - Property tax bill
+   - Government-issued letter
+
+### Additional (may be required for high-value accounts):
+4. Proof of Income:
+   - Recent pay stubs (last 3 months)
+   - Tax returns (last 2 years)
+   - Employment letter
+
+5. Source of Funds documentation (for deposits over $10,000)
+
+## KYC Verification Process
+1. Submit documents online (upload via app/website) or in-branch
+2. Initial review within 24-48 hours
+3. Verification may include:
+   - Document authenticity check
+   - Database cross-reference
+   - Address verification
+   - Phone verification
+4. Approval or rejection notification via email
+5. If rejected, customer has 15 days to submit corrected documents
+
+## KYC Status Types
+- PENDING: Documents submitted, awaiting review
+- VERIFIED: All documents verified successfully
+- REJECTED: Documents failed verification (reason provided)
+- EXPIRED: Documents have expired, re-submission required
+
+## KYC Renewal
+- KYC must be renewed every 2 years for regular accounts
+- Every 1 year for high-risk accounts
+- Expired KYC may result in transaction restrictions
+- 30-day grace period after expiry before restrictions apply
+- Notification sent 60 days before KYC expiry
+
+## Compliance
+- All customer data stored in compliance with federal regulations
+- Anti-Money Laundering (AML) screening on all accounts
+- Suspicious Activity Reports (SAR) filed as required
+- Customer data encrypted at rest and in transit
+- Right to access and correct personal information
+- Data retention: 5 years after account closure

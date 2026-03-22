@@ -1,0 +1,62 @@
+# AgentBanker - Fees and Charges Schedule
+
+## Account Fees
+- Monthly maintenance fee (Checking): $5 (waived with direct deposit or $1,500 balance)
+- Monthly maintenance fee (Savings): $0 (with $500 minimum balance), $10 below minimum
+- Paper statement fee: $3/month (free for e-statements)
+- Account closure fee (within 90 days): $25
+- Dormant account fee (no activity for 12 months): $10/month
+
+## ATM Fees
+- AgentBanker ATMs: Free unlimited
+- Non-AgentBanker ATMs (domestic): $2.50 per transaction
+- International ATMs: $5.00 per transaction + 3% foreign transaction fee
+- ATM balance inquiry: Free at AgentBanker ATMs, $1.00 at others
+
+## Transfer Fees
+- Internal transfers (between AgentBanker accounts): Free
+- ACH transfers: Free
+- Domestic wire transfer (outgoing): $25
+- Domestic wire transfer (incoming): Free
+- International wire transfer (outgoing): $45
+- International wire transfer (incoming): $15
+- Expedited transfer (same day): $10 additional
+
+## Card Fees
+- Debit card issuance: Free
+- Debit card replacement: $10 ($0 for fraud-related)
+- Credit card annual fee: Varies by card type ($0 - $95)
+- Cash advance fee: 3% of amount (minimum $10)
+- Foreign transaction fee: 2.5% (waived on premium cards)
+- Late payment fee: $35
+- Returned payment fee: $25
+
+## Loan Fees
+- Personal loan processing: 1.5% of loan amount
+- Home loan processing: 0.5% of loan amount
+- Auto loan processing: 1.0% of loan amount
+- Late EMI payment: $35 or 5% of EMI
+- Loan prepayment fee: None (after initial 6 months)
+- Loan modification fee: $150
+- Duplicate loan statement: $5
+
+## Overdraft Fees
+- Overdraft fee: $35 per occurrence
+- Extended overdraft fee: $5/day after 5 consecutive days
+- Overdraft protection transfer fee: $10
+- Maximum overdraft fees per day: 3 ($105)
+
+## Other Fees
+- Cashier's check: $10
+- Money order: $5
+- Stop payment: $30
+- Returned deposit item: $15
+- Legal process fee (garnishment): $100
+- Account research fee: $25/hour (minimum 1 hour)
+- Notary service: Free for account holders
+
+## Fee Waivers
+- Students: Monthly maintenance fee waived
+- Seniors (65+): Free cashier's checks, no ATM fees
+- Military: All monthly fees waived
+- Premium accounts ($25,000+ balance): Most fees waived

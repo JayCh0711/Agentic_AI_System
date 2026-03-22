@@ -1,0 +1,58 @@
+# AgentBanker - Account Policies
+
+## Account Types
+
+### Savings Account
+- Minimum balance requirement: $500
+- Annual interest rate: 3.5% APY
+- Maximum 6 withdrawals per month (federal regulation)
+- No monthly maintenance fee if minimum balance is maintained
+- Fee of $10/month if balance falls below minimum
+- Free online and mobile banking access
+- Free debit card included
+
+### Checking Account
+- No minimum balance requirement
+- Interest rate: 0.5% APY
+- Unlimited transactions
+- Monthly maintenance fee: $5 (waived with direct deposit or $1,500 average balance)
+- Free checks (first box)
+- Overdraft protection available up to $500
+- Overdraft fee: $35 per occurrence
+
+### Fixed Deposit (Certificate of Deposit)
+- Minimum deposit: $1,000
+- Interest rates: 5.0% (1 year), 5.5% (2 years), 6.0% (3 years), 6.5% (5 years)
+- Early withdrawal penalty: 3 months of interest for terms under 1 year, 6 months for longer terms
+- Interest can be paid monthly or at maturity
+- Auto-renewal option available
+- FDIC insured up to $250,000
+
+## Account Opening Requirements
+- Must be 18 years or older
+- Valid government-issued photo ID (passport, driver's license)
+- Social Security Number
+- Proof of address (utility bill, bank statement, lease agreement)
+- Minimum opening deposit: $25 for checking, $500 for savings
+- KYC verification must be completed within 30 days
+
+## Account Closing
+- No fee for closing accounts open more than 90 days
+- Early closure fee: $25 for accounts less than 90 days old
+- All pending transactions must be cleared
+- Outstanding loans or negative balances must be settled
+- Written request required (in-branch or via secure message)
+
+## Daily Transaction Limits
+- ATM withdrawal: $500 per day
+- Debit card purchases: $5,000 per day
+- Online transfers: $10,000 per day
+- Wire transfers: $25,000 per day (domestic), $10,000 (international)
+- Limits can be temporarily increased by calling customer service
+
+## Account Security
+- Two-factor authentication required for online banking
+- Account automatically locked after 5 failed login attempts
+- Unlock by calling customer service or visiting a branch
+- Transaction alerts available via email and SMS
+- Biometric login available on mobile app

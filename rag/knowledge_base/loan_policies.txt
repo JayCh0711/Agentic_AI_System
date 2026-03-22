@@ -1,0 +1,74 @@
+# AgentBanker - Loan Policies
+
+## Personal Loan
+- Loan amount: $1,000 to $50,000
+- Interest rate: 8.0% to 18.0% (based on credit score)
+- Tenure: 12 to 60 months
+- No collateral required
+- Processing fee: 1.5% of loan amount
+- Prepayment allowed after 6 months with no penalty
+- Credit score requirement: Minimum 650
+- Debt-to-income ratio must be below 40%
+
+## Home Loan (Mortgage)
+- Loan amount: $50,000 to $500,000
+- Interest rate: 6.5% to 8.5% (fixed or variable)
+- Tenure: 5 to 30 years (60 to 360 months)
+- Property serves as collateral
+- Down payment: Minimum 20% (10% with PMI)
+- Processing fee: 0.5% of loan amount
+- Credit score requirement: Minimum 700
+- Home inspection and appraisal required
+- Homeowner's insurance mandatory
+- Property tax escrow required
+
+## Auto Loan
+- Loan amount: $5,000 to $75,000
+- Interest rate: 7.0% to 12.0%
+- Tenure: 24 to 72 months
+- Vehicle serves as collateral
+- Down payment: Minimum 10%
+- Processing fee: 1.0% of loan amount
+- Credit score requirement: Minimum 650
+- Vehicle must be less than 7 years old (for used cars)
+- Gap insurance recommended
+
+## Education Loan
+- Loan amount: $5,000 to $100,000
+- Interest rate: 4.5% to 8.0%
+- Tenure: 36 to 120 months
+- No collateral required up to $50,000
+- Collateral required for amounts above $50,000
+- Grace period: 6 months after graduation
+- Interest subsidy during study period for eligible students
+- Credit score requirement: Minimum 600 (or co-signer)
+- Accepted for accredited institutions only
+
+## Business Loan
+- Loan amount: $10,000 to $200,000
+- Interest rate: 9.0% to 16.0%
+- Tenure: 12 to 60 months
+- Business plan required
+- Minimum 2 years in business
+- Processing fee: 2.0% of loan amount
+- Credit score requirement: Minimum 680
+- Business financial statements required (2 years)
+- Personal guarantee may be required
+
+## General Loan Policies
+- Maximum 3 active loans per customer
+- Total EMI should not exceed 50% of monthly income
+- Late payment fee: $35 or 5% of EMI (whichever is higher)
+- 3 consecutive missed payments may result in loan default
+- Default reported to credit bureaus
+- Loan restructuring available for customers facing hardship
+- Refinancing available after 12 months of regular payments
+- All loans are subject to credit committee approval
+
+## EMI Calculation
+- EMI = [P × R × (1+R)^N] / [(1+R)^N - 1]
+- P = Principal loan amount
+- R = Monthly interest rate (annual rate / 12 / 100)
+- N = Tenure in months
+- EMI includes both principal and interest components
+- EMI date is fixed as the 5th of every month

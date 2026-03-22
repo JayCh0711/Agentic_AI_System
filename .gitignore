@@ -1,0 +1,25 @@
+# Virtual Environment - NEVER upload this
+venv/
+
+# Model cache - too large for GitHub
+data/model_cache/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db

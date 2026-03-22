@@ -1,0 +1,58 @@
+# AgentBanker - Fraud & Security Policies
+
+## Fraud Detection
+- Real-time transaction monitoring 24/7
+- Machine learning based anomaly detection
+- Transactions flagged if they exceed normal spending patterns
+- International transactions automatically flagged for verification
+- Multiple transactions over $1,000 within 1 hour trigger alert
+- ATM withdrawals from different cities within 4 hours flagged
+
+## Types of Fraud We Monitor
+- Card cloning and skimming
+- Phishing and social engineering
+- Account takeover attempts
+- Identity theft
+- Check fraud
+- Wire transfer fraud
+- Mobile banking fraud
+
+## What to Do If You Suspect Fraud
+1. Call our 24/7 fraud hotline immediately: 1-800-BANK-SAFE
+2. Do NOT share your OTP, PIN, or password with anyone
+3. Lock your card through the mobile app or call center
+4. File a fraud dispute within 60 days of the transaction
+5. Visit nearest branch with valid ID for identity verification
+6. File a police report for significant losses
+
+## Fraud Liability Policy
+- Zero liability for unauthorized electronic transactions reported within 2 business days
+- Maximum $50 liability if reported within 2-60 days
+- Full liability if reported after 60 days
+- Provisional credit issued within 10 business days of dispute filing
+- Investigation completed within 45 days (90 days for new accounts)
+- Written notification of investigation results
+
+## Account Security Measures
+- 256-bit SSL encryption for all online transactions
+- Two-factor authentication (2FA) mandatory
+- Biometric authentication on mobile app
+- Session timeout after 10 minutes of inactivity
+- IP-based login monitoring
+- Device fingerprinting
+- CAPTCHA for sensitive operations
+
+## Card Security
+- EMV chip technology on all cards
+- Contactless payment limit: $100 without PIN
+- Card can be locked/unlocked via mobile app
+- Virtual card numbers for online shopping
+- Travel notification required for international use
+- Card automatically blocked after 3 wrong PIN attempts
+
+## Reporting Security Incidents
+- Email: security@agentbanker.com
+- Phone: 1-800-BANK-SAFE (24/7)
+- In-app: Security > Report Incident
+- Branch: Visit with valid photo ID
+- Response time: Critical incidents within 1 hour, others within 24 hours

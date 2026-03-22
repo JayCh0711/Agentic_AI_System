@@ -1,0 +1,313 @@
+2026-03-10 20:31:01 | main                      | INFO     | Python Version: 3.11.3
+2026-03-10 20:37:50 | database                  | INFO     | Database engine created: sqlite:///./agentbanker.db
+2026-03-10 20:37:51 | seed_data                 | INFO     | Generated 10 customers
+2026-03-10 20:37:51 | seed_data                 | INFO     | Generated 22 accounts
+2026-03-10 20:37:51 | seed_data                 | INFO     | Generated 162 transactions
+2026-03-10 20:37:51 | seed_data                 | INFO     | Generated 8 loans
+2026-03-10 20:37:51 | seed_data                 | INFO     | Generated 15 complaints
+2026-03-10 20:37:51 | seed_data                 | INFO     | Generated 29 KYC documents
+2026-03-10 20:37:51 | seed_data                 | INFO     | Generated 14 fraud alerts
+2026-03-10 20:38:01 | database                  | INFO     | Database engine created: sqlite:///./agentbanker.db
+2026-03-10 20:38:01 | main                      | INFO     | Found 10 customers
+2026-03-10 20:38:01 | main                      | INFO     | Testing with customer: Mary Smith (CUST00001)
+2026-03-10 20:38:01 | main                      | INFO     |   Accounts: 3
+2026-03-10 20:38:01 | main                      | INFO     |   Transactions (first account): 5
+2026-03-10 20:38:01 | main                      | INFO     |   Loans: 0
+2026-03-10 20:38:12 | main                      | INFO     | Python Version: 3.11.3
+2026-03-10 20:51:25 | main                      | INFO     | Python Version: 3.11.3
+2026-03-10 20:51:58 | llm_provider              | INFO     | LLMProvider initialized (model: TinyLlama/TinyLlama-1.1B-Chat-v1.0)
+2026-03-10 20:51:58 | hf_models                 | INFO     | HFModelManager initialized
+2026-03-10 20:51:58 | llm_provider              | INFO     | Testing LLM connection...
+2026-03-10 20:58:58 | hf_models                 | INFO     | SentimentAnalyzer initialized (lazy load: distilbert-base-uncased-finetuned-sst-2-english)
+2026-03-10 20:58:58 | hf_models                 | INFO     | Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2026-03-10 20:59:59 | hf_models                 | INFO     | Sentiment model unloaded from memory
+2026-03-10 20:59:59 | hf_models                 | INFO     | NERExtractor initialized (lazy load: dslim/bert-base-NER)
+2026-03-10 20:59:59 | hf_models                 | INFO     | Loading NER model: dslim/bert-base-NER...
+2026-03-10 21:01:25 | hf_models                 | INFO     | NER model unloaded from memory
+2026-03-10 21:01:25 | hf_models                 | INFO     | EmbeddingModel initialized (lazy load: sentence-transformers/all-MiniLM-L6-v2)
+2026-03-10 21:01:25 | hf_models                 | INFO     | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2...
+2026-03-10 21:02:08 | hf_models                 | INFO     | Freeing HF model memory...
+2026-03-10 21:02:08 | hf_models                 | INFO     | Embedding model unloaded from memory
+2026-03-10 21:02:09 | llm_provider              | INFO     | LLM unloaded from memory
+2026-03-10 21:28:02 | database                  | INFO     | Database engine created: sqlite:///./agentbanker.db
+2026-03-10 21:28:15 | llm_provider              | INFO     | LLMProvider initialized (model: TinyLlama/TinyLlama-1.1B-Chat-v1.0)
+2026-03-10 21:28:15 | hf_models                 | INFO     | HFModelManager initialized
+2026-03-10 21:28:15 | graph                     | INFO     | BankingAgentSystem initialized
+2026-03-10 21:28:15 | graph                     | INFO     | Active customer set to: CUST00001
+2026-03-10 21:28:20 | graph                     | INFO     | 
+============================================================
+2026-03-10 21:28:20 | graph                     | INFO     | ============================================================
+2026-03-10 21:28:20 | hf_models                 | INFO     | NERExtractor initialized (lazy load: dslim/bert-base-NER)
+2026-03-10 21:28:20 | hf_models                 | INFO     | SentimentAnalyzer initialized (lazy load: distilbert-base-uncased-finetuned-sst-2-english)
+2026-03-10 21:28:20 | hf_models                 | INFO     | Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2026-03-10 21:28:22 | graph                     | INFO     | Sentiment: positive | Priority: low | Escalation: False
+2026-03-10 21:28:22 | hf_models                 | INFO     | Loading NER model: dslim/bert-base-NER...
+2026-03-10 21:28:24 | graph                     | INFO     | Entities found: []
+2026-03-10 21:28:24 | hf_models                 | INFO     | Sentiment model unloaded from memory
+2026-03-10 21:28:24 | hf_models                 | INFO     | NER model unloaded from memory
+2026-03-10 21:28:24 | agent.router              | INFO     | Routing query: 'hi...'
+2026-03-10 21:28:24 | agent.router              | INFO     | No keywords matched, defaulting to customer_service
+2026-03-10 21:28:24 | agent.router              | INFO     | Route: customer_service (confidence: 0.50) | Matched: []
+2026-03-10 21:28:24 | graph                     | INFO     | Route decision: customer_service (confidence: 0.5)
+2026-03-10 21:28:24 | graph                     | INFO     | Routing to node: customer_service
+2026-03-10 21:28:24 | agent.customer_service    | INFO     | Processing query for CUST00001: hi
+2026-03-10 22:11:20 | database                  | INFO     | Database engine created: sqlite:///./agentbanker.db
+2026-03-10 22:11:20 | seed_data                 | INFO     | Generated 10 customers
+2026-03-10 22:11:20 | seed_data                 | INFO     | Generated 19 accounts
+2026-03-10 22:11:20 | seed_data                 | INFO     | Generated 137 transactions
+2026-03-10 22:11:20 | seed_data                 | INFO     | Generated 13 loans
+2026-03-10 22:11:20 | seed_data                 | INFO     | Generated 9 complaints
+2026-03-10 22:11:20 | seed_data                 | INFO     | Generated 30 KYC documents
+2026-03-10 22:11:20 | seed_data                 | INFO     | Generated 9 fraud alerts
+2026-03-10 22:11:20 | database                  | ERROR    | Database session error: (sqlite3.IntegrityError) UNIQUE constraint failed: customers.customer_id
+[SQL: INSERT INTO customers (customer_id, first_name, last_name, email, phone, date_of_birth, address, city, state, zip_code, credit_score, risk_level, is_active, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) RETURNING id]
+[parameters: ('CUST00001', 'Joseph', 'Taylor', 'joseph.taylor1@email.com', '+14472107352', '1977-05-24', '9258 Elm St', 'San Antonio', 'TX', '78201', 744, 'LOW', 1, '2025-10-14 16:41:20.613911', '2026-03-10 16:41:20.676086')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-03-10 22:11:57 | llm_provider              | INFO     | LLMProvider initialized (model: TinyLlama/TinyLlama-1.1B-Chat-v1.0)
+2026-03-10 22:11:57 | hf_models                 | INFO     | HFModelManager initialized
+2026-03-10 22:11:57 | document_loader           | INFO     | DocumentLoader initialized: C:\Users\hp\Documents\Agentic_AI\rag\knowledge_base
+2026-03-10 22:11:57 | vector_store              | INFO     | VectorStore initialized (lazy load)
+2026-03-10 22:11:57 | vector_store              | INFO     | Initializing ChromaDB at: ./chroma_db
+2026-03-10 22:11:58 | document_loader           | INFO     | Found 6 documents in knowledge base
+2026-03-10 22:11:58 | document_loader           | INFO     |   Loaded account_policies.txt: 8 chunks
+2026-03-10 22:11:58 | document_loader           | INFO     |   Loaded faq.txt: 13 chunks
+2026-03-10 22:11:58 | document_loader           | INFO     |   Loaded fees_charges.txt: 9 chunks
+2026-03-10 22:11:58 | document_loader           | INFO     |   Loaded fraud_security.txt: 8 chunks
+2026-03-10 22:11:58 | document_loader           | INFO     |   Loaded kyc_policies.txt: 7 chunks
+2026-03-10 22:11:58 | document_loader           | INFO     |   Loaded loan_policies.txt: 7 chunks
+2026-03-10 22:11:58 | document_loader           | INFO     | Total chunks loaded: 52
+2026-03-10 22:11:58 | hf_models                 | INFO     | EmbeddingModel initialized (lazy load: sentence-transformers/all-MiniLM-L6-v2)
+2026-03-10 22:11:58 | hf_models                 | INFO     | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2...
+2026-03-10 22:12:05 | vector_store              | INFO     |   Indexed batch 1: 20/52 chunks
+2026-03-10 22:12:05 | vector_store              | INFO     |   Indexed batch 2: 40/52 chunks
+2026-03-10 22:12:05 | vector_store              | INFO     |   Indexed batch 3: 52/52 chunks
+2026-03-10 22:12:15 | database                  | INFO     | Database engine created: sqlite:///./agentbanker.db
+2026-03-10 22:12:29 | llm_provider              | INFO     | LLMProvider initialized (model: TinyLlama/TinyLlama-1.1B-Chat-v1.0)
+2026-03-10 22:12:30 | hf_models                 | INFO     | HFModelManager initialized
+2026-03-10 22:12:30 | document_loader           | INFO     | DocumentLoader initialized: C:\Users\hp\Documents\Agentic_AI\rag\knowledge_base
+2026-03-10 22:12:30 | vector_store              | INFO     | VectorStore initialized (lazy load)
+2026-03-10 22:12:30 | vector_store              | INFO     | Initializing ChromaDB at: ./chroma_db
+2026-03-10 22:12:36 | graph                     | INFO     | BankingAgentSystem initialized
+2026-03-10 22:12:36 | graph                     | INFO     | BankingAgentSystem initialized
+2026-03-10 22:12:36 | graph                     | INFO     | Active customer set to: CUST00001
+2026-03-10 22:12:36 | graph                     | INFO     | 
+============================================================
+2026-03-10 22:12:36 | graph                     | INFO     | ============================================================
+2026-03-10 22:12:36 | hf_models                 | INFO     | NERExtractor initialized (lazy load: dslim/bert-base-NER)
+2026-03-10 22:12:36 | hf_models                 | INFO     | SentimentAnalyzer initialized (lazy load: distilbert-base-uncased-finetuned-sst-2-english)
+2026-03-10 22:12:36 | hf_models                 | INFO     | Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2026-03-10 22:12:39 | graph                     | INFO     | Sentiment: positive | Priority: low | Escalation: False
+2026-03-10 22:12:39 | hf_models                 | INFO     | Loading NER model: dslim/bert-base-NER...
+2026-03-10 22:12:41 | graph                     | INFO     | Entities found: []
+2026-03-10 22:12:41 | hf_models                 | INFO     | Sentiment model unloaded from memory
+2026-03-10 22:12:41 | hf_models                 | INFO     | NER model unloaded from memory
+2026-03-10 22:12:41 | agent.router              | INFO     | Routing query: 'hi...'
+2026-03-10 22:12:41 | agent.router              | INFO     | No keywords matched, defaulting to customer_service
+2026-03-10 22:12:41 | agent.router              | INFO     | Route: customer_service (confidence: 0.50) | Matched: []
+2026-03-10 22:12:41 | graph                     | INFO     | Route decision: customer_service (confidence: 0.5)
+2026-03-10 22:12:41 | hf_models                 | INFO     | EmbeddingModel initialized (lazy load: sentence-transformers/all-MiniLM-L6-v2)
+2026-03-10 22:12:41 | hf_models                 | INFO     | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2...
+2026-03-10 22:12:46 | vector_store              | INFO     | Search for 'hi...': 3 results found
+2026-03-10 22:12:46 | graph                     | INFO     | RAG context retrieved: 549 chars
+2026-03-10 22:12:46 | graph                     | INFO     | Routing to node: customer_service
+2026-03-10 22:12:46 | agent.customer_service    | INFO     | Processing query for CUST00001: hi
+2026-03-10 22:12:46 | agent.customer_service    | INFO     | Sub-intent: account_query
+2026-03-10 22:13:23 | graph                     | INFO     | Active customer set to: CUST00001
+2026-03-10 22:13:23 | graph                     | INFO     | 
+============================================================
+2026-03-10 22:13:23 | graph                     | INFO     | ============================================================
+2026-03-10 22:13:23 | hf_models                 | INFO     | Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2026-03-10 22:13:26 | graph                     | INFO     | Sentiment: negative | Priority: high | Escalation: True
+2026-03-10 22:13:26 | hf_models                 | INFO     | Loading NER model: dslim/bert-base-NER...
+2026-03-10 22:13:28 | graph                     | INFO     | Entities found: []
+2026-03-10 22:13:28 | hf_models                 | INFO     | Sentiment model unloaded from memory
+2026-03-10 22:13:28 | hf_models                 | INFO     | NER model unloaded from memory
+2026-03-10 22:13:28 | agent.router              | INFO     | Routing query: 'how can i open my account?...'
+2026-03-10 22:13:28 | agent.router              | INFO     | Route: customer_service (confidence: 1.00) | Matched: ['account', 'my account']
+2026-03-10 22:13:28 | graph                     | INFO     | Route decision: customer_service (confidence: 1.0)
+2026-03-10 22:13:29 | vector_store              | INFO     | Search for 'how can i open my account?...': 3 results found
+2026-03-10 22:13:29 | graph                     | INFO     | RAG context retrieved: 1436 chars
+2026-03-10 22:13:29 | graph                     | INFO     | Routing to node: customer_service
+2026-03-10 22:13:29 | agent.customer_service    | INFO     | Processing query for CUST00001: how can i open my account?
+2026-03-10 22:13:29 | agent.customer_service    | INFO     | Sub-intent: account_query
+2026-03-10 22:14:01 | graph                     | INFO     | BankingAgentSystem initialized
+2026-03-10 22:14:01 | graph                     | INFO     | Active customer set to: CUST00001
+2026-03-10 22:14:01 | graph                     | INFO     | 
+============================================================
+2026-03-10 22:14:01 | graph                     | INFO     | ============================================================
+2026-03-10 22:14:01 | hf_models                 | INFO     | Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2026-03-10 22:14:04 | graph                     | INFO     | Sentiment: negative | Priority: high | Escalation: True
+2026-03-10 22:14:04 | hf_models                 | INFO     | Loading NER model: dslim/bert-base-NER...
+2026-03-10 22:14:07 | graph                     | INFO     | Entities found: []
+2026-03-10 22:14:07 | hf_models                 | INFO     | Sentiment model unloaded from memory
+2026-03-10 22:14:07 | hf_models                 | INFO     | NER model unloaded from memory
+2026-03-10 22:14:07 | agent.router              | INFO     | Routing query: 'how to open account?...'
+2026-03-10 22:14:07 | agent.router              | INFO     | Route: customer_service (confidence: 1.00) | Matched: ['account', 'open account']
+2026-03-10 22:14:07 | graph                     | INFO     | Route decision: customer_service (confidence: 1.0)
+2026-03-10 22:14:08 | vector_store              | INFO     | Search for 'how to open account?...': 3 results found
+2026-03-10 22:14:08 | graph                     | INFO     | RAG context retrieved: 1436 chars
+2026-03-10 22:14:08 | graph                     | INFO     | Routing to node: customer_service
+2026-03-10 22:14:08 | agent.customer_service    | INFO     | Processing query for CUST00001: how to open account?
+2026-03-10 22:14:08 | agent.customer_service    | INFO     | Sub-intent: account_query
+2026-03-10 22:16:30 | graph                     | INFO     | Active customer set to: CUST00001
+2026-03-10 22:16:30 | graph                     | INFO     | 
+============================================================
+2026-03-10 22:16:30 | graph                     | INFO     | ============================================================
+2026-03-10 22:16:30 | hf_models                 | INFO     | Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2026-03-10 22:16:33 | graph                     | INFO     | Sentiment: negative | Priority: high | Escalation: True
+2026-03-10 22:16:33 | hf_models                 | INFO     | Loading NER model: dslim/bert-base-NER...
+2026-03-10 22:16:36 | graph                     | INFO     | Entities found: []
+2026-03-10 22:16:36 | hf_models                 | INFO     | Sentiment model unloaded from memory
+2026-03-10 22:16:36 | hf_models                 | INFO     | NER model unloaded from memory
+2026-03-10 22:16:36 | agent.router              | INFO     | Routing query: 'how to open account?...'
+2026-03-10 22:16:36 | agent.router              | INFO     | Route: customer_service (confidence: 1.00) | Matched: ['account', 'open account']
+2026-03-10 22:16:36 | graph                     | INFO     | Route decision: customer_service (confidence: 1.0)
+2026-03-10 22:16:37 | vector_store              | INFO     | Search for 'how to open account?...': 3 results found
+2026-03-10 22:16:37 | graph                     | INFO     | RAG context retrieved: 1436 chars
+2026-03-10 22:16:37 | graph                     | INFO     | Routing to node: customer_service
+2026-03-10 22:16:37 | agent.customer_service    | INFO     | Processing query for CUST00001: how to open account?
+2026-03-10 22:16:37 | agent.customer_service    | INFO     | Sub-intent: account_query
+2026-03-10 22:20:31 | graph                     | INFO     | Active customer set to: CUST00001
+2026-03-10 22:20:31 | graph                     | INFO     | 
+============================================================
+2026-03-10 22:20:31 | graph                     | INFO     | ============================================================
+2026-03-10 22:20:31 | hf_models                 | INFO     | Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2026-03-10 22:20:33 | graph                     | INFO     | Sentiment: negative | Priority: high | Escalation: True
+2026-03-10 22:20:33 | hf_models                 | INFO     | Loading NER model: dslim/bert-base-NER...
+2026-03-10 22:20:36 | graph                     | INFO     | Entities found: []
+2026-03-10 22:20:36 | hf_models                 | INFO     | Sentiment model unloaded from memory
+2026-03-10 22:20:36 | hf_models                 | INFO     | NER model unloaded from memory
+2026-03-10 22:20:36 | agent.router              | INFO     | Routing query: 'how to open account?...'
+2026-03-10 22:20:36 | agent.router              | INFO     | Route: customer_service (confidence: 1.00) | Matched: ['account', 'open account']
+2026-03-10 22:20:36 | graph                     | INFO     | Route decision: customer_service (confidence: 1.0)
+2026-03-10 22:20:36 | vector_store              | INFO     | Search for 'how to open account?...': 3 results found
+2026-03-10 22:20:36 | graph                     | INFO     | RAG context retrieved: 1436 chars
+2026-03-10 22:20:36 | graph                     | INFO     | Routing to node: customer_service
+2026-03-10 22:20:36 | agent.customer_service    | INFO     | Processing query for CUST00001: how to open account?
+2026-03-10 22:20:36 | agent.customer_service    | INFO     | Sub-intent: account_query
+2026-03-10 22:22:46 | graph                     | INFO     | Active customer set to: CUST00001
+2026-03-10 22:22:47 | graph                     | INFO     | 
+============================================================
+2026-03-10 22:22:47 | graph                     | INFO     | ============================================================
+2026-03-10 22:22:47 | hf_models                 | INFO     | Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2026-03-10 22:22:49 | graph                     | INFO     | Sentiment: negative | Priority: high | Escalation: True
+2026-03-10 22:22:49 | hf_models                 | INFO     | Loading NER model: dslim/bert-base-NER...
+2026-03-10 22:22:52 | graph                     | INFO     | Entities found: []
+2026-03-10 22:22:52 | hf_models                 | INFO     | Sentiment model unloaded from memory
+2026-03-10 22:22:52 | hf_models                 | INFO     | NER model unloaded from memory
+2026-03-10 22:22:52 | agent.router              | INFO     | Routing query: 'how to open account?...'
+2026-03-10 22:22:52 | agent.router              | INFO     | Route: customer_service (confidence: 1.00) | Matched: ['account', 'open account']
+2026-03-10 22:22:52 | graph                     | INFO     | Route decision: customer_service (confidence: 1.0)
+2026-03-10 22:22:52 | vector_store              | INFO     | Search for 'how to open account?...': 3 results found
+2026-03-10 22:22:52 | graph                     | INFO     | RAG context retrieved: 1436 chars
+2026-03-10 22:22:52 | graph                     | INFO     | Routing to node: customer_service
+2026-03-10 22:22:52 | agent.customer_service    | INFO     | Processing query for CUST00001: how to open account?
+2026-03-10 22:22:52 | agent.customer_service    | INFO     | Sub-intent: account_query
+2026-03-10 22:27:01 | database                  | INFO     | Database engine created: sqlite:///./agentbanker.db
+2026-03-10 22:27:38 | llm_provider              | INFO     | LLMProvider initialized (model: TinyLlama/TinyLlama-1.1B-Chat-v1.0)
+2026-03-10 22:27:38 | hf_models                 | INFO     | HFModelManager initialized
+2026-03-10 22:27:38 | document_loader           | INFO     | DocumentLoader initialized: C:\Users\hp\Documents\Agentic_AI\rag\knowledge_base
+2026-03-10 22:27:38 | vector_store              | INFO     | VectorStore initialized (lazy load)
+2026-03-10 22:27:39 | graph                     | INFO     | BankingAgentSystem initialized
+2026-03-10 22:27:39 | graph                     | INFO     | BankingAgentSystem initialized
+2026-03-10 22:27:39 | vector_store              | INFO     | Initializing ChromaDB at: ./chroma_db
+2026-03-10 22:27:39 | vector_store              | INFO     | ? ChromaDB ready. Collection 'banking_knowledge' has 52 documents
+2026-03-10 22:27:39 | graph                     | INFO     | Active customer set to: CUST00010
+2026-03-10 22:27:39 | graph                     | INFO     | 
+============================================================
+2026-03-10 22:27:39 | graph                     | INFO     | ? New query from CUST00010: Hi
+2026-03-10 22:27:39 | graph                     | INFO     | ============================================================
+2026-03-10 22:27:39 | graph                     | INFO     | ? Building AgentBanker LangGraph (with RAG)...
+2026-03-10 22:27:39 | hf_models                 | INFO     | SentimentAnalyzer initialized (lazy load: distilbert-base-uncased-finetuned-sst-2-english)
+2026-03-10 22:27:39 | hf_models                 | INFO     | NERExtractor initialized (lazy load: dslim/bert-base-NER)
+2026-03-10 22:27:39 | graph                     | INFO     | ? LangGraph compiled successfully (with RAG)!
+2026-03-10 22:27:39 | graph                     | INFO     | ? Preprocessing user query...
+2026-03-10 22:27:39 | hf_models                 | INFO     | Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2026-03-10 22:27:42 | hf_models                 | INFO     | ? Sentiment model loaded
+2026-03-10 22:27:42 | graph                     | INFO     | Sentiment: positive | Priority: low | Escalation: False
+2026-03-10 22:27:42 | hf_models                 | INFO     | Loading NER model: dslim/bert-base-NER...
+2026-03-10 22:27:43 | hf_models                 | INFO     | ? NER model loaded
+2026-03-10 22:27:44 | graph                     | INFO     | Entities found: []
+2026-03-10 22:27:44 | hf_models                 | INFO     | Sentiment model unloaded from memory
+2026-03-10 22:27:44 | hf_models                 | INFO     | NER model unloaded from memory
+2026-03-10 22:27:44 | graph                     | INFO     | ? Routing query...
+2026-03-10 22:27:44 | agent.router              | INFO     | Routing query: 'hi...'
+2026-03-10 22:27:44 | agent.router              | INFO     | No keywords matched, defaulting to customer_service
+2026-03-10 22:27:44 | agent.router              | INFO     | Route: customer_service (confidence: 0.50) | Matched: []
+2026-03-10 22:27:44 | graph                     | INFO     | Route decision: customer_service (confidence: 0.5)
+2026-03-10 22:27:44 | graph                     | INFO     | ? Retrieving relevant knowledge base context...
+2026-03-10 22:27:44 | hf_models                 | INFO     | EmbeddingModel initialized (lazy load: sentence-transformers/all-MiniLM-L6-v2)
+2026-03-10 22:27:44 | hf_models                 | INFO     | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2...
+2026-03-10 22:27:50 | hf_models                 | INFO     | ? Embedding model loaded
+2026-03-10 22:27:50 | vector_store              | INFO     | Search for 'Hi...': 3 results found
+2026-03-10 22:27:50 | graph                     | INFO     | RAG context retrieved: 549 chars
+2026-03-10 22:27:50 | graph                     | INFO     | Routing to node: customer_service
+2026-03-10 22:27:50 | graph                     | INFO     | ? Customer Service Agent processing...
+2026-03-10 22:27:50 | agent.customer_service    | INFO     | Processing query for CUST00010: Hi
+2026-03-10 22:27:50 | agent.customer_service    | INFO     | Sub-intent: account_query
+2026-03-10 22:27:50 | llm_provider              | INFO     | ? Loading model: TinyLlama/TinyLlama-1.1B-Chat-v1.0 (this may take 1-2 minutes first time)...
+2026-03-10 22:28:11 | llm_provider              | INFO     | ? Model loaded in 20.9s
+2026-03-10 22:31:16 | graph                     | INFO     | ? Formatting final response...
+2026-03-10 22:31:16 | graph                     | INFO     | ? Response generated by Customer Service Agent (1330 chars)
+2026-03-10 22:32:27 | graph                     | INFO     | Active customer set to: CUST00001
+2026-03-10 22:32:27 | graph                     | INFO     | 
+============================================================
+2026-03-10 22:32:27 | graph                     | INFO     | ? New query from CUST00001: hi
+2026-03-10 22:32:27 | graph                     | INFO     | ============================================================
+2026-03-10 22:32:27 | graph                     | INFO     | ? Preprocessing user query...
+2026-03-10 22:32:27 | hf_models                 | INFO     | Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2026-03-10 22:32:31 | hf_models                 | INFO     | ? Sentiment model loaded
+2026-03-10 22:32:31 | graph                     | INFO     | Sentiment: positive | Priority: low | Escalation: False
+2026-03-10 22:32:31 | hf_models                 | INFO     | Loading NER model: dslim/bert-base-NER...
+2026-03-10 22:32:32 | hf_models                 | INFO     | ? NER model loaded
+2026-03-10 22:32:33 | graph                     | INFO     | Entities found: []
+2026-03-10 22:32:33 | hf_models                 | INFO     | Sentiment model unloaded from memory
+2026-03-10 22:32:33 | hf_models                 | INFO     | NER model unloaded from memory
+2026-03-10 22:32:33 | graph                     | INFO     | ? Routing query...
+2026-03-10 22:32:33 | agent.router              | INFO     | Routing query: 'hi...'
+2026-03-10 22:32:33 | agent.router              | INFO     | No keywords matched, defaulting to customer_service
+2026-03-10 22:32:33 | agent.router              | INFO     | Route: customer_service (confidence: 0.50) | Matched: []
+2026-03-10 22:32:33 | graph                     | INFO     | Route decision: customer_service (confidence: 0.5)
+2026-03-10 22:32:33 | graph                     | INFO     | ? Retrieving relevant knowledge base context...
+2026-03-10 22:32:33 | vector_store              | INFO     | Search for 'hi...': 3 results found
+2026-03-10 22:32:33 | graph                     | INFO     | RAG context retrieved: 549 chars
+2026-03-10 22:32:33 | graph                     | INFO     | Routing to node: customer_service
+2026-03-10 22:32:33 | graph                     | INFO     | ? Customer Service Agent processing...
+2026-03-10 22:32:33 | agent.customer_service    | INFO     | Processing query for CUST00001: hi
+2026-03-10 22:32:33 | agent.customer_service    | INFO     | Sub-intent: account_query
+2026-03-10 22:36:35 | graph                     | INFO     | ? Formatting final response...
+2026-03-10 22:36:35 | graph                     | INFO     | ? Response generated by Customer Service Agent (1887 chars)
+2026-03-10 22:37:57 | graph                     | INFO     | Active customer set to: CUST00001
+2026-03-10 22:37:57 | graph                     | INFO     | 
+============================================================
+2026-03-10 22:37:57 | graph                     | INFO     | ? New query from CUST00001: how to open bank account?
+2026-03-10 22:37:57 | graph                     | INFO     | ============================================================
+2026-03-10 22:37:57 | graph                     | INFO     | ? Preprocessing user query...
+2026-03-10 22:37:57 | hf_models                 | INFO     | Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2026-03-10 22:38:00 | hf_models                 | INFO     | ? Sentiment model loaded
+2026-03-10 22:38:00 | graph                     | INFO     | Sentiment: negative | Priority: high | Escalation: True
+2026-03-10 22:38:00 | hf_models                 | INFO     | Loading NER model: dslim/bert-base-NER...
+2026-03-10 22:38:01 | hf_models                 | INFO     | ? NER model loaded
+2026-03-10 22:38:02 | graph                     | INFO     | Entities found: []
+2026-03-10 22:38:03 | hf_models                 | INFO     | Sentiment model unloaded from memory
+2026-03-10 22:38:03 | hf_models                 | INFO     | NER model unloaded from memory
+2026-03-10 22:38:03 | graph                     | INFO     | ? Routing query...
+2026-03-10 22:38:03 | agent.router              | INFO     | Routing query: 'how to open bank account?...'
+2026-03-10 22:38:03 | agent.router              | INFO     | Route: customer_service (confidence: 1.00) | Matched: ['account']
+2026-03-10 22:38:03 | graph                     | INFO     | Route decision: customer_service (confidence: 1.0)
+2026-03-10 22:38:03 | graph                     | INFO     | ? Retrieving relevant knowledge base context...
+2026-03-10 22:38:03 | vector_store              | INFO     | Search for 'how to open bank account?...': 3 results found
+2026-03-10 22:38:03 | graph                     | INFO     | RAG context retrieved: 1464 chars
+2026-03-10 22:38:03 | graph                     | INFO     | Routing to node: customer_service
+2026-03-10 22:38:03 | graph                     | INFO     | ? Customer Service Agent processing...
+2026-03-10 22:38:03 | agent.customer_service    | INFO     | Processing query for CUST00001: how to open bank account?
+2026-03-10 22:38:03 | agent.customer_service    | INFO     | Sub-intent: account_query
+2026-03-10 22:42:07 | graph                     | INFO     | ? Formatting final response...
+2026-03-10 22:42:07 | graph                     | INFO     | ? Response generated by Customer Service Agent (1802 chars)
+2026-03-10 22:49:53 | database                  | INFO     | Database engine created: sqlite:///./agentbanker.db
+2026-03-10 22:50:15 | llm_provider              | INFO     | LLMProvider initialized (model: TinyLlama/TinyLlama-1.1B-Chat-v1.0)
+2026-03-10 22:50:15 | hf_models                 | INFO     | HFModelManager initialized
+2026-03-10 22:50:15 | document_loader           | INFO     | DocumentLoader initialized: C:\Users\hp\Documents\Agentic_AI\rag\knowledge_base
+2026-03-10 22:50:15 | vector_store              | INFO     | VectorStore initialized (lazy load)
+2026-03-10 22:50:15 | vector_store              | INFO     | Initializing ChromaDB at: ./chroma_db
+2026-03-10 22:50:16 | vector_store              | INFO     | ? ChromaDB ready. Collection 'banking_knowledge' has 52 documents
